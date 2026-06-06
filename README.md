@@ -41,20 +41,6 @@
 #### 直接使用编译好的程序（如有）
 将 `doc_translator.exe` 和 `pdfium.dll` 放在同一目录下，双击运行。
 
-#### 从源码编译（Windows PowerShell）
-
-```powershell
-# 克隆项目（此处假设您已获取整个脚本）
-# 运行 build_final12.ps1 脚本，该脚本会：
-#   1. 创建项目结构
-#   2. 编译 release 版本
-#   3. 自动下载 pdfium.dll 到 target/release/
-
-.\build_final12.ps1
-```
-
-编译成功后，可执行文件位于 `doc_translator_final12/target/release/doc_translator.exe`。
-
 **注意**：首次编译需要安装 [Rust](https://www.rust-lang.org/) 工具链。
 
 ### 3. 使用
